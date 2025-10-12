@@ -38,5 +38,12 @@ env/
 *_shifted.srt
 test_*.srt
 
+# Video files
+*.mp4
+*.avi
+*.mkv
+*.webm
+*.mov
+
 # OS
 Thumbs.db
