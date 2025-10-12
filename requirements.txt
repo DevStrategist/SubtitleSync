@@ -1,0 +1,8 @@
+# SubtitleSync has no external dependencies
+# All required modules are part of Python's standard library:
+# - tkinter (GUI framework)
+# - re (regular expressions)
+# - datetime (time calculations)
+# - os (file operations)
+
+# This file is included for completeness and future extensibility
